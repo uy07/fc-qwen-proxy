@@ -1,0 +1,11 @@
+{
+  "name": "fc-qwen-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "零依赖的千问 / OpenAI 兼容代理（阿里云函数计算 FC + 百炼 DashScope）",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
